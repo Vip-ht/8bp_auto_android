@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">8BP Automation</string>
+    <string name="accessibility_service_label">8BP Auto Touch Service</string>
+    <string name="accessibility_service_description">Cho phép ứng dụng thực hiện chạm, vuốt, nhập liệu và bấm xóa dữ liệu tự động.</string>
+</resources>

@@ -1,0 +1,51 @@
+# === Sensitive & Local Config Files ===
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+signing.properties
+google-services.json
+
+# === Build Outputs & Release Artifacts ===
+build/
+*/build/
+app/release/
+app/debug/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+proguard/
+
+# === Gradle & Native Build Caches ===
+.gradle/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# === Keep Gradle Wrapper JAR ===
+!gradle/wrapper/gradle-wrapper.jar
+
+# === IDE & Editor Files ===
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.vscode/
+
+# === Logs, Dumps & OS Files ===
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.bak
